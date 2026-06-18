@@ -1,0 +1,1 @@
+module go-ml-inference-server\n\ngo 1.21\n
